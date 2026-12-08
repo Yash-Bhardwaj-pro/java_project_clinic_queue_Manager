@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClinicQ - Dashboard</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🩺</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo"><span class="dot">+</span> ClinicQ</div>
+    <div class="who">
+      <span id="userName">...</span>
+      <span class="pill" id="userRole"></span>
+      <button class="btn sm secondary" id="logoutBtn" type="button">Logout</button>
+    </div>
+  </header>
+
+  <nav class="nav-tabs" id="tabs"></nav>
+  <main><div class="panel" id="view"><div class="spinner"></div></div></main>
+
+  <div id="modalRoot"></div>
+  <div id="toasts"></div>
+
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

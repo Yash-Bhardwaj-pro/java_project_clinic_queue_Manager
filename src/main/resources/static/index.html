@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClinicQ - Smart Clinic Queue</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🩺</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="landing-nav">
+    <div class="logo"><span class="dot">+</span> ClinicQ</div>
+    <span class="small">Smart token queue &amp; medicine reminders</span>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h1>Skip the crowded waiting room. <span>Wait smarter.</span></h1>
+      <p class="lead">Book a token online, watch your live wait time shrink, and never miss a medicine refill again.</p>
+      <div class="hero-stats">
+        <div><strong>Live</strong>wait estimates</div>
+        <div><strong>1-tap</strong>token booking</div>
+        <div><strong>Auto</strong>refill reminders</div>
+      </div>
+    </div>
+    <div class="float-token">#7</div>
+
+    <div class="auth-card">
+      <div class="tabs-inline">
+        <button type="button" id="tabLogin" class="active">Login</button>
+        <button type="button" id="tabRegister">Register</button>
+      </div>
+
+      <div id="formError" class="form-error hidden"></div>
+
+      <!-- LOGIN -->
+      <form id="loginForm">
+        <div class="field">
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" type="email" placeholder="you@example.com" required autocomplete="username">
+        </div>
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" placeholder="Your password" required autocomplete="current-password">
+        </div>
+        <button class="btn block" type="submit" id="loginBtn">Login</button>
+      </form>
+
+      <!-- REGISTER -->
+      <form id="registerForm" class="hidden">
+        <div class="field">
+          <label for="regName">Full name</label>
+          <input id="regName" type="text" placeholder="Asha Verma" required>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="regEmail">Email</label>
+            <input id="regEmail" type="email" placeholder="you@example.com" required autocomplete="username">
+          </div>
+          <div class="field">
+            <label for="regPhone">Phone</label>
+            <input id="regPhone" type="tel" placeholder="9876543210">
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="regPassword">Password (min 6)</label>
+            <input id="regPassword" type="password" minlength="6" required autocomplete="new-password">
+          </div>
+          <div class="field">
+            <label for="regRole">I am a</label>
+            <select id="regRole">
+              <option value="PATIENT">Patient</option>
+              <option value="RECEPTIONIST">Receptionist</option>
+              <option value="DOCTOR">Doctor</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="staffFields" class="hidden">
+          <div class="field">
+            <label for="regStaffCode">Clinic staff code</label>
+            <input id="regStaffCode" type="text" placeholder="Given by the clinic">
+          </div>
+          <div id="doctorFields" class="hidden">
+            <div class="row">
+              <div class="field">
+                <label for="regSpecialization">Specialization</label>
+                <input id="regSpecialization" type="text" placeholder="General Physician">
+              </div>
+              <div class="field">
+                <label for="regRoom">Room no.</label>
+                <input id="regRoom" type="text" placeholder="101">
+              </div>
+            </div>
+            <div class="field">
+              <label for="regQualification">Qualification</label>
+              <input id="regQualification" type="text" placeholder="MBBS, MD">
+            </div>
+          </div>
+        </div>
+
+        <button class="btn block" type="submit" id="registerBtn">Create account</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature"><div class="icon">🎫</div><h3>Digital tokens</h3><p class="muted">Pick a doctor session and get your token number instantly. No duplicate numbers, ever.</p></div>
+    <div class="feature"><div class="icon">⏱️</div><h3>Live wait time</h3><p class="muted">Your estimate updates as the doctor works through the queue, learning from real consultation times.</p></div>
+    <div class="feature"><div class="icon">👥</div><h3>Fair queue</h3><p class="muted">If someone doesn't show up, everyone behind moves up automatically.</p></div>
+    <div class="feature"><div class="icon">💊</div><h3>Medicine tracker</h3><p class="muted">See how many tablets are left and get a nudge before you run out or your course ends.</p></div>
+  </section>
+
+  <footer>ClinicQ &copy; 2026 - a demo clinic queue manager</footer>
+
+  <div id="toasts"></div>
+  <script src="js/common.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
